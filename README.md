@@ -17,7 +17,7 @@ PollyGlot is an AI-powered language application that helps users translate text 
 - **Responsive Design:** Use PollyGlot on desktop and mobile devices.
 
 ## 📸 Screenshots
-**Translation Interface**
+![Screenshot](https://github.com/sedra103/PollyGlot/blob/6dc28d5a46ef62fceb5a3530bdead310abe9cdb7/pollyglot-showcase-v2.png)
 
 ## 🛠️ Technologies
 
