@@ -1,6 +1,8 @@
 # 🦜 PollyGlot
 **Your AI-powered translation and language learning companion.**
 
+**Live Demo 🌐 : https://pollyglot-pay9.onrender.com/**
+
 This project was inspired by Scrimba solo projects following the career path of Introduction to AI Engineering
 
 PollyGlot is an AI-powered language application that helps users translate text and explore the language beyond literal translations. It provides useful vocabulary, alternative expressions, example sentences, and pronunciation support to make language learning more interactive.
@@ -13,6 +15,9 @@ PollyGlot is an AI-powered language application that helps users translate text 
 - **Example Sentences:** Learn through additional sentences and their translations.
 - **Pronunciation Support:** Listen to words and sentences using the browser's Speech Synthesis API.
 - **Responsive Design:** Use PollyGlot on desktop and mobile devices.
+
+## 📸 Screenshots
+**Translation Interface**
 
 ## 🛠️ Technologies
 
