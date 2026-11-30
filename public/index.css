@@ -1,0 +1,339 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;700;800&family=Poppins:wght@400;500;600;700&display=swap');
+
+*{
+    box-sizing: border-box;
+}
+body{
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background-color: #f5f5f5;;
+}
+
+/*Main Container*/
+.app-container{
+    width: 100%;
+    max-width: 450px;
+    margin: 30px auto;
+    background-color: white;
+}
+
+/*Header*/
+.hero{
+    background-color: #0b1830;
+    background-image: url("assets/worldmap.png");
+    background-size: cover;
+    background-position: center;
+    min-height: 150px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+}
+
+.hero img{
+    max-width: 95px;
+
+}
+
+.hero h1{
+    font-family: 'Big Shoulders Display', sans-serif;
+    color: #32CD32;
+    font-size: 40px;
+    font-weight: 800;
+    margin: 0;
+}
+
+.hero p{
+    font-size:12px;
+    font-size: 500;
+    color: white;
+    margin: 0;
+}
+
+.translator-card{
+    background-color: #ffff;
+    padding: 24px;
+    border: 3px solid #252F42;
+    border-radius: 15px;
+    margin-top: 20px;
+}
+
+.translator-card h3{
+    color: #035A9D;
+    font-weight: bold;
+    font-size: 20px;
+    margin: 0 0 14px;
+    text-align: center;
+}
+
+textarea{
+    width: 100%;
+    min-height: 120px;
+    padding: 14px;
+    font-size: 20px;
+    background-color: #EFF0F4;
+    border: 1px solid #D5D9E2;
+    border-radius: 8px;
+    outline: none;
+    resize: vertical;
+}
+
+textarea::placeholder{
+    color: #9299A6;
+}
+
+textarea:focus {
+    border-color: #00609F;
+    box-shadow: 0 0 0 2px rgba(0, 96, 159, 0.12);
+}
+
+.language-selection{
+    margin-top: 24px;
+    text-align: center;
+}
+.language-options{
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin-bottom: 14px;
+}
+
+.language-card{
+    position: relative;
+    flex: 1;
+    min-width: 0;
+    border: 2px solid #D8DEE8;
+    border-radius: 12px;
+    overflow: hidden;
+    cursor: pointer;
+    background-color: white;
+    transition: border-color 0.2s ease;
+}
+
+.language-card input{
+    position: absolute;
+    opacity: 0;
+    pointer-events: none;
+}
+
+.language-card:has(input:checked) {
+    border: 2px solid #035A9D;
+}
+
+.language-card:has(input:checked)::after {
+    content: "✓";
+    position: absolute;
+    top: 5px;
+    right: 5px;
+    width: 21px;
+    height: 21px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #035A9D;
+    color: white;
+    border-radius: 50%;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.language-card img{
+    display: block;
+    width: 100%;
+    height: 85px;
+    object-fit: cover;
+    border: 1px solid #D5D9E2;
+    border-radius: 2px;
+}
+
+.language-card span{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    padding: 7px 2px;
+    font-size: 13px;
+    font-weight: 600;
+    color: #333;
+}
+
+.language-card .language-flag {
+    display: inline-block;
+    flex: 0 0 auto;
+    width: 20px;
+    height: 14px;
+    object-fit: cover;
+    border: 1px solid #D5D9E2;
+    border-radius: 2px;
+}
+
+.action-btn{
+    width: 100%;
+    min-height:50px;
+    border: none;
+    border-radius: 6px;
+    background-color: #035A9D;
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.action-btn:hover {
+    background-color: #004A7C;
+}
+
+.text-box {
+    width: 100%;
+    min-height: 70px;
+    padding: 14px;
+    margin-bottom: 24px;
+    background-color: #EEF0F5;
+    border: 1px solid #D5D9E2;
+    border-radius: 6px;
+
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px;
+    color: #263449;
+    line-height: 1.6;
+
+    white-space: pre-wrap;
+    overflow-wrap: break-word;
+}
+
+/* Highlight translated text */
+.translated-text {
+    background-color: #F4F8FC;
+    border-color: #00609F;
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+}
+.btn-group {
+    display: flex;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+.btn-group button {
+    flex: 1;
+}
+
+.explore-btn {
+    background-color: #035A9D;
+    color: white;
+    border: 2px solid #035A9D;
+}
+
+.explore-btn:hover {
+    background-color: #024777;
+}
+
+.start-over-btn {
+    background-color: #E5E7EB;
+    color: #374151;
+    border: 2px solid #E5E7EB;
+}
+
+.start-over-btn:hover {
+    background-color: #D1D5DB;
+}
+
+
+.vocab-card {
+    background-color: #F3F7FB;
+    padding: 16px;
+    border-radius: 10px;
+    margin-bottom: 12px;
+    border-left: 4px solid #035A9D;
+}
+
+.vocab-expression {
+    color: #035A9D;
+    font-size: 18px;
+    font-weight: 700;
+    margin: 0 0 8px;
+}
+
+
+.vocab-explanation {
+    color: #4B5563;
+    font-size: 14px;
+    margin: 0 0 12px;
+}
+
+.vocab-example {
+    background-color: #E3EFFA;
+    color: #174B73;
+    padding: 10px 12px;
+    border-radius: 6px;
+    font-size: 14px;
+    margin: 0;
+    line-height: 1.6;
+}
+
+.alternative-card {
+    background-color: #F3F7FB;
+    border: 1px solid #D8E6F2;
+    border-radius: 8px;
+    padding: 12px 15px;
+    margin-bottom: 10px;
+    color: #174B73;
+    line-height: 1.6;
+}
+
+
+.example-card {
+    background-color: #F3F7FB;
+    border: 1px solid #D8E6F2;
+    border-radius: 10px;
+    padding: 16px;
+    margin-bottom: 12px;
+}
+
+.example-sentence {
+    color: #035A9D;
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 1.7;
+    margin: 0 0 10px;
+}
+
+
+.example-translation {
+    color: #6B7280;
+    font-size: 14px;
+    line-height: 1.6;
+    margin: 0;
+    padding-top: 9px;
+    border-top: 1px solid #D8E6F2;
+}
+
+/*speaker button*/
+.speak-btn {
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    font-size: 18px;
+    padding: 5px;
+    border-radius: 50%;
+    transition: background-color 0.2s ease;
+}
+
+.speak-btn:hover {
+    background-color: #D8EAF8;
+}
+ 
+/* Initially hide the result section */
+#result-section {
+    display: none;
+}
+/*row layout for speaker */
+.speech-row {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}

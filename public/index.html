@@ -1,0 +1,85 @@
+<!doctype html>
+<html>
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="index.css">
+    </head>
+    <body>
+        <main class="app-container">
+            <header class="hero">
+            <img src="assets/parrot.png">
+            <div class="hero-content">
+                <h1>PollyGlot</h1>
+                <p>Perfect Translation Every Time</p>
+            </div>
+         </header>
+         <section class="translator">
+            <div class="translator-card" id="input-section">
+                <h3>Text to translate 👇</h3>
+                <textarea id="user-input" placeholder="Write your text here..." rows="4"></textarea>
+                
+                <div class="language-selection">
+                <h3>Select language 👇</h3>
+                <div class="language-options">
+                    <label class="language-card">
+                        <input type="radio" name="language" value="Korean" checked>
+                        <img src="assets/korea.png" alt="Korean landscape">
+                        <span>Korean<img class="language-flag" src="assets/kr-flag.png" alt="Korean flag"></span>
+                    </label>
+
+                    <label class="language-card">
+                        <input type="radio" name="language" value="Turkish"> 
+                        <img src="assets/turkey.png" alt="Turkish landscape">
+                        <span>Turkish<img class="language-flag" src="assets/tr-flag.png" alt="Turkish flag"></span>
+                    </label>
+
+                    <label class="language-card">
+                        <input type="radio" name="language" value="Japanese">
+                         <img src="assets/japan.png" alt="Japanese landscape">
+                        <span>Japanese<img class="language-flag" src="assets/jpn-flag.png" alt="Japanese flag"></span>
+                    </label>
+                </div>
+                </div>
+                
+                <button class="action-btn" id="translate-btn">Translate</button>
+            </div>
+            <div class="translator-card" id="result-section">
+                <h3>Original Text 👇</h3>
+                <div class="text-box" id="original-text">
+                <!-- Original text will appear here -->
+                </div>
+
+                <h3>Translated Text 👇</h3>
+                <div class="text-box translated-text" id="translated-text">
+                <!-- Translated text will appear here -->
+                </div>
+
+                <div id="explanation-section" style="display: none;">
+                    <h3>Useful Vocabulary</h3>
+                    <div id="vocabulary"></div>
+
+                    <h3>Alternative Expressions</h3>
+                    <div id="alternatives"></div>
+
+                    <h3>More Examples</h3>
+                    <div id="examples"></div>
+                </div>
+
+                
+                <div class="btn-group">
+                    
+                    <button class="action-btn explore-btn" id="explore-btn">
+                        Explain ✨
+                    </button>
+                    <button class="action-btn start-over-btn" id="start-over-btn">
+                        Start Over
+                    </button>
+                </div>
+            </div>
+         </section>
+        </main>
+        <!-- Your HTML here -->
+         
+        <script src="index.js" type="module"></script>
+    </body>
+</html>
