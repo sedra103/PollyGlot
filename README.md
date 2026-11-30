@@ -16,6 +16,16 @@ PollyGlot is an AI-powered language application that helps users translate text 
 - **Pronunciation Support:** Listen to words and sentences using the browser's Speech Synthesis API.
 - **Responsive Design:** Use PollyGlot on desktop and mobile devices.
 
+- ## 🌍 Supported Languages
+
+PollyGlot currently supports translation **from English into three target languages**:
+
+- 🇰🇷 Korean
+- 🇹🇷 Turkish
+- 🇯🇵 Japanese
+
+*Note: Translation from other source languages is not currently supported.*
+
 ## 📸 Screenshots
 ![Screenshot](https://github.com/sedra103/PollyGlot/blob/6dc28d5a46ef62fceb5a3530bdead310abe9cdb7/pollyglot-showcase-v2.png)
 
